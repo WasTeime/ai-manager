@@ -1,0 +1,1 @@
+"""VK-канал (Callback API)."""

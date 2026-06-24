@@ -1,0 +1,36 @@
+# Environment
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Данные
+data/chroma_db/
+data/bot.db
+data/logs/
+# Токен Telegram-бота (секрет), задаётся через админ-панель
+data/bot_settings.json
+# Профиль компании — runtime-данные, заполняется через админ-панель
+data/business_profile.json
+
+# ONNX-модель эмбеддингов (~2 ГБ) — артефакт, не хранится в git.
+# Скачивается/кладётся локально, см. README → «ONNX-модель эмбеддингов».
+data/model_onnx/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Auto Claude data directory
+.auto-claude/
+
+# Всё, что относится к Claude — не хранится в репозитории
+.claude/
+CLAUDE.md
+HANDOFF.md

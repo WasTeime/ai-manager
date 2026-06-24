@@ -1,0 +1,10 @@
+.env
+.git
+.claude
+.gitignore
+__pycache__
+*.pyc
+*.pyo
+data/bot.db
+data/chroma_db
+data/logs

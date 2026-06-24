@@ -1,0 +1,28 @@
+# Telegram-бот
+aiogram==3.4.1
+
+# Веб-слой (VK, виджет, панели менеджера/администратора)
+fastapi>=0.110.0
+uvicorn>=0.27.0
+python-multipart>=0.0.9   # загрузка файлов в админ-панель
+
+# Парсинг загружаемых документов (админ-панель)
+pypdf>=4.0.0
+python-docx>=1.1.0
+
+# AI-провайдер (OpenRouter через HTTP)
+httpx>=0.26
+
+# База знаний: ChromaDB + локальные ONNX-эмбеддинги
+chromadb==0.4.22
+onnxruntime>=1.16
+tokenizers>=0.15
+numpy>=1.24,<2.0
+
+# База данных
+aiosqlite==0.19.0
+
+# Конфигурация
+python-dotenv==1.0.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
